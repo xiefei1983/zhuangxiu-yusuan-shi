@@ -6,6 +6,7 @@
 
 ## 直接使用
 
+- 在线介绍页：<https://xiefei1983.github.io/>
 - 在 WorkBuddy 里搜索专家名：**装修预算估算师**
 - 或打开 WorkBuddy 分享页：<https://www.workbuddy.cn/share/asset?shareCode=mt44g3G5EU2fg2MXarIvOS&sig=DYuIfipuYC7cd9yi>
 
@@ -41,4 +42,4 @@
 
 ## 更新记录
 
-- **2026-12-28**：建立公开介绍页，补充三块预算结构图与示例提问；对应 WorkBuddy 专家 `zhuangxiu-yusuan-shi`，版本 `v0.5.0`。
+- **2026-12-28**：上线在线介绍页 <https://xiefei1983.github.io/>；补充三块预算结构图与示例提问；对应 WorkBuddy 专家 `zhuangxiu-yusuan-shi`，版本 `v0.5.0`。
