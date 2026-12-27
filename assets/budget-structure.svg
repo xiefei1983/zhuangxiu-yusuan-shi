@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#F7F5EF"/>
+  <rect width="1200" height="16" fill="#00B386"/>
+  <text x="56" y="112" font-family="'Noto Serif CJK SC','Songti SC',serif" font-size="60" font-weight="700" fill="#132722">一张预算表，拆成三块看</text>
+  <text x="58" y="164" font-family="'Noto Sans CJK SC','PingFang SC',sans-serif" font-size="27" fill="#5E6E69">装修预算估算师 · 三轮问清需求，三块拆解，逐项核对</text>
+  <g>
+    <rect x="58" y="220" width="344" height="335" rx="26" fill="#FFFFFF" stroke="#E7E2D6"/>
+    <rect x="86" y="244" width="12" height="74" rx="6" fill="#00B386"/>
+    <text x="120" y="296" font-family="'Noto Sans CJK SC','PingFang SC',sans-serif" font-size="43" font-weight="700" fill="#132722">主材</text>
+    <text x="98" y="382" font-family="'Noto Sans CJK SC','PingFang SC',sans-serif" font-size="30" fill="#5E6E69"><tspan x="98" dy="0">瓷砖 / 地板</tspan><tspan x="98" dy="50">洁具 / 门</tspan><tspan x="98" dy="50">灯具 / 五金</tspan></text>
+  </g>
+  <g>
+    <rect x="429" y="220" width="344" height="335" rx="26" fill="#FFFFFF" stroke="#E7E2D6"/>
+    <rect x="457" y="244" width="12" height="74" rx="6" fill="#F26B3A"/>
+    <text x="491" y="296" font-family="'Noto Sans CJK SC','PingFang SC',sans-serif" font-size="43" font-weight="700" fill="#132722">定制</text>
+    <text x="469" y="382" font-family="'Noto Sans CJK SC','PingFang SC',sans-serif" font-size="30" fill="#5E6E69"><tspan x="469" dy="0">橱柜 / 衣柜</tspan><tspan x="469" dy="50">门窗 / 阳台</tspan><tspan x="469" dy="50">木作 / 台面</tspan></text>
+  </g>
+  <g>
+    <rect x="800" y="220" width="344" height="335" rx="26" fill="#FFFFFF" stroke="#E7E2D6"/>
+    <rect x="828" y="244" width="12" height="74" rx="6" fill="#0E3B32"/>
+    <text x="862" y="296" font-family="'Noto Sans CJK SC','PingFang SC',sans-serif" font-size="43" font-weight="700" fill="#132722">人工 + 辅料</text>
+    <text x="840" y="382" font-family="'Noto Sans CJK SC','PingFang SC',sans-serif" font-size="30" fill="#5E6E69"><tspan x="840" dy="0">水电 / 泥瓦</tspan><tspan x="840" dy="50">木工 / 油漆</tspan><tspan x="840" dy="50">辅材 / 损耗</tspan></text>
+  </g>
+  <rect x="58" y="608" width="1084" height="114" rx="24" fill="#0E3B32"/>
+  <text x="600" y="679" text-anchor="middle" font-family="'Noto Sans CJK SC','PingFang SC',sans-serif" font-size="35" font-weight="700" fill="#FFFFFF">三轮问清需求　→　三块拆解　→　逐项预算表</text>
+  <text x="58" y="768" font-family="'Noto Sans CJK SC','PingFang SC',sans-serif" font-size="24" fill="#5E6E69">WorkBuddy 搜索「装修预算估算师」｜免费公开</text>
+</svg>
